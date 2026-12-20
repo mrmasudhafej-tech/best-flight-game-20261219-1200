@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Post — Dawn Kite Run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Saffron Post flight game canvas"></canvas>
+  <section id="brief" aria-label="Mission briefing">
+    <h1>SAFFRON POST</h1>
+    <p class="sub">Dawn Kite Run over the Meghna flats</p>
+    <p id="briefText">Thread the gold rings, mind your fuel, then put the little mail kite down on Runway 09 before the mist closes in.</p>
+    <div id="missionButtons" role="group" aria-label="Choose a sortie">
+      <button data-mission="0" class="picked">1 · Dawn Rings</button>
+      <button data-mission="1">2 · River Post</button>
+      <button data-mission="2">3 · Storm Return</button>
+    </div>
+    <button id="flyButton">Take off (Enter)</button>
+    <p class="keys">Mouse steers · W/S pitch · A/D bank · Shift/Ctrl throttle · Space air-brake · X drop parcel · C camera · P pause · R restart · M sound</p>
+  </section>
+  <div id="toast" role="status"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
